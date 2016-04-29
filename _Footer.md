@@ -1,0 +1,1 @@
+This is Daisy's first try on Github trying to create one blog of her own.
